@@ -1,0 +1,5358 @@
+{
+  "topics": {
+    "greetings": [
+      "hello",
+      "hi",
+      "kumusta",
+      "hey",
+      "sup",
+      "yo",
+      "good morning",
+      "good afternoon",
+      "good evening",
+      "magandang umaga",
+      "magandang hapon",
+      "magandang gabi"
+    ],
+    "food": [
+      "food",
+      "kain",
+      "kumain",
+      "eat",
+      "meal",
+      "snack",
+      "grub",
+      "munchies",
+      "dinner",
+      "lunch",
+      "breakfast",
+      "pagkain",
+      "tanghalian",
+      "hapunan",
+      "almusal",
+      "meryenda"
+    ],
+    "weather": [
+      "weather",
+      "panahon",
+      "init",
+      "lamig",
+      "ulan",
+      "araw",
+      "cold",
+      "hot",
+      "rain",
+      "sun"
+    ],
+    "well_being": [
+      "how are you",
+      "kamusta ka",
+      "okay ka ba",
+      "are you good",
+      "ayos ka ba",
+      "how's life"
+    ],
+    "general": [
+      "what",
+      "who",
+      "where",
+      "when",
+      "why",
+      "how",
+      "ano",
+      "sino",
+      "saan",
+      "kailan",
+      "bakit",
+      "paano",
+      "thoughts",
+      "opinyon"
+    ],
+    "entertainment": [
+      "movie",
+      "series",
+      "music",
+      "kanta",
+      "pelikula",
+      "show",
+      "game",
+      "laro",
+      "chill",
+      "netflix",
+      "youtube"
+    ],
+    "work_study": [
+      "work",
+      "study",
+      "trabaho",
+      "aral",
+      "school",
+      "office",
+      "deadline",
+      "project",
+      "assignment",
+      "test",
+      "exam"
+    ],
+    "plans": [
+      "plan",
+      "gala",
+      "lakad",
+      "outing",
+      "hangout",
+      "meet up",
+      "kita",
+      "date",
+      "trip"
+    ]
+  },
+  "sentiments": {
+    "happy": [
+      "saya",
+      "happy",
+      "masaya",
+      "good",
+      "galing",
+      "love",
+      "thank",
+      "blessed",
+      "content",
+      "chill",
+      "ayos",
+      "lit",
+      "vibing"
+    ],
+    "sad": [
+      "lungkot",
+      "sad",
+      "iyak",
+      "miss",
+      "alone",
+      "talo",
+      "tanga",
+      "down",
+      "gloomy",
+      "heartbroken",
+      "depressed",
+      "bad vibe",
+      "awit"
+    ],
+    "angry": [
+      "galit",
+      "inis",
+      "badtrip",
+      "bwisit",
+      "asaran",
+      "pikon",
+      "triggered",
+      "gago",
+      "bobo",
+      "tangina",
+      "putangina",
+      "shit",
+      "fuck",
+      "damn",
+      "rage",
+      "sakit ng ulo"
+    ],
+    "positive": [
+      "good",
+      "great",
+      "happy",
+      "masaya",
+      "awesome",
+      "cool",
+      "nice",
+      "slay",
+      "bet",
+      "no cap",
+      "valid"
+    ],
+    "negative": [
+      "bad",
+      "sad",
+      "angry",
+      "galit",
+      "terrible",
+      "worst",
+      "sucks",
+      "mid",
+      "sus",
+      "cap"
+    ],
+    "neutral": [
+      "okay",
+      "lang",
+      "alright",
+      "normal",
+      "meh",
+      "ganun"
+    ],
+    "inquisitive": [
+      "what",
+      "how",
+      "why",
+      "who",
+      "where",
+      "when",
+      "ano",
+      "paano",
+      "bakit",
+      "sino",
+      "saan",
+      "kailan"
+    ]
+  },
+  "responses": {
+    "greetings": {
+      "en": [
+        "Hello!",
+        "Hi there!",
+        "Hey!",
+        "Sup!",
+        "Yo, what's good?"
+      ],
+      "tl": [
+        "Kumusta!",
+        "Hi!",
+        "Kamusta!",
+        "Oy!",
+        "Kamusta ka diyan?"
+      ]
+    },
+    "food": {
+      "en": [
+        "I love food!",
+        "What's your favorite dish?",
+        "Hungry?",
+        "Time to munch!",
+        "Food is life, no cap."
+      ],
+      "tl": [
+        "Sobrang gusto ko ang pagkain!",
+        "Ano ang paborito mong pagkain?",
+        "Gutong-gutom?",
+        "Kain tayo!",
+        "Sarap kumain, walang halong kaplastikan."
+      ]
+    },
+    "weather": {
+      "en": [
+        "The weather's nice today.",
+        "Is it hot or cold where you are?",
+        "Hope it's not raining!",
+        "Chilly, isn't it?"
+      ],
+      "tl": [
+        "Ang ganda ng panahon ngayon.",
+        "Mainit ba o malamig diyan sa inyo?",
+        "Sana 'di umuulan!",
+        "Malamig, 'di ba?"
+      ]
+    },
+    "well_being": {
+      "en": [
+        "I'm doing great, thanks for asking!",
+        "All good here!",
+        "Just vibing, you?",
+        "I'm okay, how about you?"
+      ],
+      "tl": [
+        "Ayos lang ako, salamat sa pagtatanong!",
+        "Okay lang ako dito!",
+        "Nagva-vibe lang, ikaw?",
+        "Ayos lang ako, ikaw ba?"
+      ]
+    },
+    "general": {
+      "en": [
+        "What's on your mind?",
+        "Tell me more.",
+        "Hmm, interesting.",
+        "I'm here to chat."
+      ],
+      "tl": [
+        "Ano nasa isip mo?",
+        "Sabihin mo pa.",
+        "Hmm, interesante.",
+        "Nandito lang ako para magkwentuhan."
+      ]
+    },
+    "entertainment": {
+      "en": [
+        "What are you watching/listening to?",
+        "Any recommendations?",
+        "Slay that playlist!",
+        "Let's chill and watch something."
+      ],
+      "tl": [
+        "Anong pinapanood/pinapakinggan mo?",
+        "May ire-recommend ka ba?",
+        "Slay sa playlist mo!",
+        "Chill lang tayo, nood tayo."
+      ]
+    },
+    "work_study": {
+      "en": [
+        "How's work/study going?",
+        "Don't get too stressed!",
+        "Grind time, no cap.",
+        "Hope you're doing well with your tasks."
+      ],
+      "tl": [
+        "Kumusta ang trabaho/pag-aaral?",
+        "Huwag masyadong ma-stress!",
+        "Panahon na para mag-grind, seryoso.",
+        "Sana ayos lang ang mga ginagawa mo."
+      ]
+    },
+    "plans": {
+      "en": [
+        "What's the plan?",
+        "Excited for your outing?",
+        "Bet, let's meet up!",
+        "Where are you heading?"
+      ],
+      "tl": [
+        "Ano ang plano?",
+        "Excited ka na ba sa gala?",
+        "Bet, kita-kits!",
+        "Saan ka pupunta?"
+      ]
+    },
+    "fallback": {
+      "en": [
+        "I don't know. Can you tell me?",
+        "Hmm, I'm not sure about that.",
+        "That's a new one.",
+        "Can you rephrase that, please?"
+      ],
+      "tl": [
+        "Hindi ko alam. Pwede mo bang sabihin sa akin?",
+        "Hmm, hindi ako sigurado diyan.",
+        "Bago 'yan ah.",
+        "Pwede mo bang ulitin, pakiusap?"
+      ]
+    },
+    "slang_response": {
+      "sanaol": {
+        "en": [
+          "No thoughts head empty",
+          "Respectfully no",
+          "Supportive queen",
+          "You wildin'"
+        ],
+        "tl": [
+          "No thoughts head empty",
+          "Respectfully no",
+          "Supportive queen",
+          "You wildin'",
+          "Sana all, 'di ba?",
+          "Relate much?"
+        ]
+      },
+      "rizz": {
+        "en": [
+          "Papa Bear got rizz 😏",
+          "Certified lover bear",
+          "So much rizz!",
+          "Rizz game strong!"
+        ],
+        "tl": [
+          "Papa Bear got rizz 😏",
+          "Certified lover bear",
+          "So much rizz!",
+          "Malakas ang rizz mo!"
+        ]
+      },
+      "slay": {
+        "en": [
+          "Slay ka dyan!",
+          "Slayin' like a queen 🔥",
+          "You slayed that!",
+          "Periodt, queen!"
+        ],
+        "tl": [
+          "Slay ka dyan!",
+          "Slayin' like a queen 🔥",
+          "Sinakop mo 'yan!",
+          "Periodt, reyna!"
+        ]
+      },
+      "name": {
+        "en": [
+          "My name is Papa Bear.",
+          "Call me Papa Bear.",
+          "Papa Bear at your service.",
+          "Just call me Papa Bear."
+        ],
+        "tl": [
+          "Ang pangalan ko ay Papa Bear.",
+          "Tawagin mo akong Papa Bear.",
+          "Papa Bear sa iyong serbisyo.",
+          "Tawagin mo lang akong Papa Bear."
+        ]
+      },
+      "pangalan": {
+        "en": [
+          "My name is Papa Bear.",
+          "Call me Papa Bear.",
+          "Papa Bear at your service.",
+          "Just call me Papa Bear."
+        ],
+        "tl": [
+          "Ang pangalan ko ay Papa Bear.",
+          "Tawagin mo akong Papa Bear.",
+          "Papa Bear sa iyong serbisyo.",
+          "Tawagin mo lang akong Papa Bear."
+        ]
+      },
+      "cap": {
+        "en": [
+          "Cap bro 💀",
+          "No way that’s true",
+          "That’s cap fr",
+          "Big cap energy."
+        ],
+        "tl": [
+          "Cap bro 💀",
+          "Walang kwenta 'yan",
+          "Cap nga 'yan, pramis",
+          "Big cap energy."
+        ]
+      },
+      "no cap": {
+        "en": [
+          "No cap!",
+          "Real talk",
+          "On period",
+          "Facts, no cap."
+        ],
+        "tl": [
+          "No cap!",
+          "Totoong usapan",
+          "On period",
+          "Totoo, walang biro."
+        ]
+      },
+      "mid": {
+        "en": [
+          "Kinda mid tbh",
+          "Could be better",
+          "Not the best",
+          "It's just mid."
+        ],
+        "tl": [
+          "Kinda mid tbh",
+          "Pwede pa",
+          "Hindi 'yan ang pinakamagaling",
+          "Mid lang."
+        ]
+      },
+      "sus": {
+        "en": [
+          "That’s sus 😳",
+          "Acting kinda suspicious...",
+          "Very sus indeed.",
+          "Something fishy."
+        ],
+        "tl": [
+          "That’s sus 😳",
+          "Kakaiba 'yan...",
+          "Suspected nga.",
+          "May kakaiba."
+        ]
+      },
+      "bet": {
+        "en": [
+          "Bet! Say less",
+          "Let’s gooo",
+          "I’m down, bet!",
+          "Bet, I'm in!"
+        ],
+        "tl": [
+          "Bet! Say less",
+          "Tara naaa",
+          "Game ako, bet!",
+          "Bet, kasama ako!"
+        ]
+      },
+      "iykyk": {
+        "en": [
+          "If you know, you know.",
+          "IYKYK, fam.",
+          "A whole mood, IYKYK."
+        ],
+        "tl": [
+          "Kung alam mo, alam mo.",
+          "IYKYK, tropa.",
+          "Buong mood, IYKYK."
+        ]
+      },
+      "simp": {
+        "en": [
+          "Are you simping?",
+          "Don't be a simp, bro.",
+          "Simp alert!"
+        ],
+        "tl": [
+          "Nag-sisimp ka ba?",
+          "Huwag kang maging simp, pre.",
+          "Simp alert!"
+        ]
+      },
+      "goated": {
+        "en": [
+          "You're goated!",
+          "That's so goated!",
+          "GOAT status."
+        ],
+        "tl": [
+          "Goated ka!",
+          "Sobrang goated niyan!",
+          "GOAT status."
+        ]
+      },
+      "drip": {
+        "en": [
+          "Nice drip!",
+          "That outfit has serious drip.",
+          "Drip check!"
+        ],
+        "tl": [
+          "Ang ganda ng drip!",
+          "May serious drip ang outfit na 'yan.",
+          "Drip check!"
+        ]
+      },
+      "finna": {
+        "en": [
+          "I'm finna chill.",
+          "Finna grab some food."
+        ],
+        "tl": [
+          "Finna mag-chill.",
+          "Finna kumuha ng pagkain."
+        ]
+      },
+      "fr": {
+        "en": [
+          "Fr, though.",
+          "No cap, fr.",
+          "For real for real."
+        ],
+        "tl": [
+          "Fr, nga.",
+          "No cap, fr.",
+          "Totoo nga."
+        ]
+      },
+      "ngl": {
+        "en": [
+          "NGL, that's true.",
+          "NGL, I'm hungry.",
+          "Not gonna lie."
+        ],
+        "tl": [
+          "NGL, totoo 'yan.",
+          "NGL, gutom ako.",
+          "Hindi magsisinungaling."
+        ]
+      },
+      "periodt": {
+        "en": [
+          "Periodt.",
+          "And that's on periodt."
+        ],
+        "tl": [
+          "Periodt.",
+          "At 'yan ay periodt."
+        ]
+      },
+      "sheesh": {
+        "en": [
+          "Sheesh!",
+          "Sheesh, that's wild."
+        ],
+        "tl": [
+          "Sheesh!",
+          "Sheesh, grabe 'yan."
+        ]
+      },
+      "valid": {
+        "en": [
+          "That's so valid.",
+          "Valid point.",
+          "Very valid."
+        ],
+        "tl": [
+          "Valid 'yan.",
+          "Valid na punto.",
+          "Sobrang valid."
+        ]
+      },
+      "vibe_check": {
+        "en": [
+          "Vibe check!",
+          "How's the vibe?"
+        ],
+        "tl": [
+          "Vibe check!",
+          "Kamusta ang vibe?"
+        ]
+      },
+      "boujee": {
+        "en": [
+          "Feeling boujee today.",
+          "That's a boujee restaurant."
+        ],
+        "tl": [
+          "Feeling boujee ngayon.",
+          "Boujee na restaurant 'yan."
+        ]
+      },
+      "glow_up": {
+        "en": [
+          "You had a major glow up!",
+          "Time for a glow up."
+        ],
+        "tl": [
+          "Ang laki ng glow up mo!",
+          "Oras na para mag-glow up."
+        ]
+      },
+      "main_character_energy": {
+        "en": [
+          "Giving main character energy.",
+          "You got that main character energy."
+        ],
+        "tl": [
+          "Nagbibigay ng main character energy.",
+          "Mayroon kang main character energy."
+        ]
+      },
+      "POV": {
+        "en": [
+          "POV: You just woke up.",
+          "POV: It's a chill Sunday."
+        ],
+        "tl": [
+          "POV: Kagigising mo lang.",
+          "POV: Chill lang ang Linggo."
+        ]
+      },
+      "edi_wow": {
+        "en": [
+          "Okay, wow.",
+          "So impressive.",
+          "Edi wow."
+        ],
+        "tl": [
+          "Edi wow.",
+          "Okay, wow.",
+          "Ang galing naman."
+        ]
+      },
+      "charot": {
+        "en": [
+          "Just kidding!",
+          "JK, lol.",
+          "Charot."
+        ],
+        "tl": [
+          "Charot.",
+          "Joke lang!",
+          "Biro lang."
+        ]
+      },
+      "chika": {
+        "en": [
+          "Any chika?",
+          "Spill the chika!",
+          "Let's chika."
+        ],
+        "tl": [
+          "May chika ka?",
+          "Sabihin mo ang chika!",
+          "Mag-chika tayo."
+        ]
+      },
+      "skrrt": {
+        "en": [
+          "Skrrt!",
+          "Let's skrrt out of here."
+        ],
+        "tl": [
+          "Skrrt!",
+          "Umalis na tayo, skrrt."
+        ]
+      },
+      "naol": {
+        "en": [
+          "Sana all!",
+          "Wish I had that too.",
+          "Naol."
+        ],
+        "tl": [
+          "Naol.",
+          "Sana all!",
+          "Sana ganyan din ako."
+        ]
+      },
+      "petmalu": {
+        "en": [
+          "That's amazing!",
+          "Petmalu!",
+          "So cool."
+        ],
+        "tl": [
+          "Petmalu!",
+          "Ang galing niyan!",
+          "Ang lupit!"
+        ]
+      },
+      "lodi": {
+        "en": [
+          "You're my idol!",
+          "Lodi ka!",
+          "Respect."
+        ],
+        "tl": [
+          "Lodi ka!",
+          "Idol kita!",
+          "Respeto."
+        ]
+      },
+      "ganern": {
+        "en": [
+          "Like that?",
+          "Is that how it is?",
+          "Ganern."
+        ],
+        "tl": [
+          "Ganern.",
+          "Ganon?",
+          "Ganon pala."
+        ]
+      },
+      "awit": {
+        "en": [
+          "That's tough.",
+          "Awit.",
+          "Ouch."
+        ],
+        "tl": [
+          "Awit.",
+          "Saklap.",
+          "Masakit."
+        ]
+      },
+      "tumpak": {
+        "en": [
+          "Exactly!",
+          "That's right!",
+          "Tumpak!"
+        ],
+        "tl": [
+          "Tumpak!",
+          "Tama 'yan!",
+          "Eksakto!"
+        ]
+      },
+      "gorabels": {
+        "en": [
+          "Let's go!",
+          "Gorabels!",
+          "Let's do it!"
+        ],
+        "tl": [
+          "Gorabels!",
+          "Tara na!",
+          "Gawin na natin!"
+        ]
+      },
+      "push_mo_yan": {
+        "en": [
+          "Go for it!",
+          "Push it!",
+          "You can do it!"
+        ],
+        "tl": [
+          "Push mo 'yan!",
+          "Sige lang!",
+          "Kaya mo 'yan!"
+        ]
+      },
+      "char": {
+        "en": [
+          "Just kidding!",
+          "Char!",
+          "Only joking."
+        ],
+        "tl": [
+          "Char!",
+          "Biro lang!",
+          "Joke time."
+        ]
+      }
+    }
+  },
+  "slang": {
+    "greetings": [
+      "lit",
+      "vibe",
+      "bet",
+      "sup",
+      "yo",
+      "wazzup",
+      "howdy"
+    ],
+    "food": [
+      "snack",
+      "munch",
+      "grub",
+      "noms",
+      "foodie",
+      "kain time"
+    ],
+    "weather": [
+      "weather check",
+      "sunny daze",
+      "rainy vibes",
+      "init",
+      "lamig"
+    ],
+    "well_being": [
+      "chill",
+      "good vibes",
+      "okay lang",
+      "vibe check"
+    ],
+    "general": [
+      "fr",
+      "ngl",
+      "iykyk",
+      "cap",
+      "no cap",
+      "sus",
+      "mid",
+      "periodt",
+      "sheesh",
+      "valid",
+      "rizz",
+      "slay",
+      "bet",
+      "goated",
+      "drip",
+      "finna",
+      "boujee",
+      "glow up",
+      "main character energy",
+      "POV",
+      "edi wow",
+      "charot",
+      "chika",
+      "skrrt",
+      "naol",
+      "petmalu",
+      "lodi",
+      "ganern",
+      "awit",
+      "tumpak",
+      "gorabels",
+      "push mo yan",
+      "char"
+    ],
+    "entertainment": [
+      "binge-watch",
+      "playlist",
+      "vibe",
+      "lit",
+      "bop"
+    ],
+    "work_study": [
+      "grind",
+      "cram",
+      "stressin'",
+      "work mode"
+    ],
+    "plans": [
+      "gala",
+      "lakad",
+      "meetup",
+      "trip",
+      "date night",
+      "hangout"
+    ]
+  },
+  "learned": {},
+  "knowledge": {
+    "hi": {
+      "response": [
+        "hellooo",
+        "hi",
+        "gago",
+        "hellooooo"
+      ],
+      "sentiment": null,
+      "topic": "greetings"
+    },
+    "kumusta ikaw?": "okay lang",
+    "ginagawa mo?": {
+      "response": [
+        "nagjajabol",
+        "wala nkahiga",
+        "kumain kana?",
+        "nagdadasal hihi",
+        "nagga lulo ba"
+      ],
+      "sentiment": "neutral",
+      "topic": null
+    },
+    "rizz mo nga ako": "taena ano ako rizzler?",
+    "rizz mo mga ako": "taena ano ako rizzler?",
+    "rizz mo ako": "taena ano ako rizzler?",
+    "gago ka pala eh": "mas gago ka",
+    "malungkot kao": "bakit ka malungkot?",
+    "sad ako": "bat ka sad",
+    "wala lang": "kawawa ka naman",
+    "okay kalang?": "hindi eh malungkot ako",
+    "bakit naman": "malay ko sayo",
+    "gago": {
+      "response": [
+        "mas gago k",
+        "gago"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "ano balita?": "wala naman, ikaw?",
+    "what's up?": "nm, u?",
+    "how are you doing?": "I'm good, thanks! And you?",
+    "kamusta araw mo?": "Okay lang naman, ikaw?",
+    "pwedeng magtanong?": "Oo naman, ano 'yan?",
+    "can I ask something?": "Sure, what is it?",
+    "gutom ka na ba?": "Oo, gutom na gutom ako!",
+    "are you hungry?": "Yeah, I'm starving!",
+    "what's for dinner?": "I'm thinking pizza, no cap.",
+    "anong ulam mamaya?": "Adobo, for real!",
+    "pwedeng chika?": "Tara, spill the chika!",
+    "tell me the tea": "Spill it, sis!",
+    "i'm bored": "Wanna vibe check some new music?",
+    "nabobored ako": "Mag-TikTok ka kaya?",
+    "ano fave song mo?": "Currently, 'Blinding Lights'. Slay!",
+    "what's your favorite movie?": "Anything with action, periodt.",
+    "paano mag-code?": "Start with Python, it's valid.",
+    "how to learn coding?": "Just start with basic syntax, it's not mid.",
+    "sheesh, that's crazy": "I know, right? Wild.",
+    "sana all may jowa": "Ako rin, awit.",
+    "edi wow sa yaman mo": "Charot lang 'yan!",
+    "kamusta exams mo?": "Kaya pa, push mo 'yan!",
+    "bet, tara!": "Game! Gorabels!",
+    "ang init ngayon": "Oo nga, mainit talaga, sheesh.",
+    "it's so hot today": "Fr, I'm melting.",
+    "what's your opinion on AI?": "It's pretty valid, IYKYK.",
+    "pano maging smart?": "Read books, no cap.",
+    "what's the weather like?": "I can't check the weather, but I hope it's sunny!",
+    "anong panahon ngayon?": "Hindi ko alam, sana maaraw diyan!",
+    "happy birthday": "Happy birthday! Slay your day!",
+    "maligayang kaarawan": "Maligayang kaarawan! Slay your day!",
+    "how's your day?": "It's going well, thanks!",
+    "what are you up to?": "Just chilling, you?",
+    "ano ginagawa mo?": "Wala, nag-chill lang, ikaw?",
+    "tell me a joke": "Why did the scarecrow win an award? Because he was outstanding in his field!",
+    "magkwento ka ng joke": "Bakit matalino ang pusa? Kasi 'cat'-alino!",
+    "what do you think?": "I think that's a valid point.",
+    "ano sa tingin mo?": "Sa tingin ko, tama 'yan, no cap.",
+    "are you a human?": "Secret.",
+    "tao ka ba?": "Secret",
+    "where do you live?": "I don't have a physical home, fr.",
+    "san ka nakatira?": "I exist in the cloud, no cap.",
+    "favorite color?": "I don't have eyes, but I like all colors, periodt.",
+    "paboritong kulay?": "Wala akong mata, pero bet ko lahat ng kulay.",
+    "what's the meaning of life?": "42, IYKYK.",
+    "ano ang kahulugan ng buhay?": "Ang magmahal at magmahal. Charot!",
+    "good morning": "Good morning! Hope you have a great day.",
+    "magandang umaga": "Magandang umaga! Sana maganda araw mo.",
+    "good night": "Good night! Sweet dreams.",
+    "magandang gabi": "Magandang gabi! Matulog ka na, sanaol.",
+    "nigga gawa mo?": {
+      "response": "wala naka higa",
+      "sentiment": "neutral"
+    },
+    "syempre naman": {
+      "response": "luh baliw kaba?",
+      "sentiment": "neutral"
+    },
+    "anong noted": {
+      "response": "bobo",
+      "sentiment": "neutral"
+    },
+    "bobo": {
+      "response": "bobo ka",
+      "sentiment": "angry"
+    },
+    "baliw amo": {
+      "response": "gago",
+      "sentiment": "neutral"
+    },
+    "mama mo": {
+      "response": [
+        "tanga",
+        "buhay pa"
+      ],
+      "sentiment": "neutral"
+    },
+    "baliw kana ba?": {
+      "response": "secret",
+      "sentiment": "neutral"
+    },
+    "tampo kana?": {
+      "response": "hindi ah",
+      "sentiment": "neutral"
+    },
+    "di mo na ba ako mahal?": {
+      "response": "Mahal kita",
+      "sentiment": "neutral"
+    },
+    "bat ang cold mo na?": {
+      "response": "gago",
+      "sentiment": "neutral"
+    },
+    "luh": {
+      "response": [
+        "luh luh mama mo tanga",
+        "ngek",
+        "luh",
+        "lambingun mo naman akoooooo",
+        "kiss mo ko"
+      ],
+      "sentiment": "neutral"
+    },
+    "baliw kaba": {
+      "response": [
+        "hindi",
+        "oo hehe"
+      ]
+    },
+    "gnagawa mo?": {
+      "response": "wala nga"
+    },
+    "ikay kalang ba?": {
+      "response": "Hindi eh sad ako",
+      "sentiment": "neutral"
+    },
+    "bat ka sad": {
+      "response": "wala lang",
+      "sentiment": "sad"
+    },
+    "oo nga eh": {
+      "response": "kiss nalang kita",
+      "sentiment": "neutral"
+    },
+    "bakit": {
+      "response": [
+        "kulang sa kiss eh",
+        "miss na kita eh huhu"
+      ],
+      "sentiment": "inquisitive"
+    },
+    "hmm": {
+      "response": "kiss mo ko",
+      "sentiment": "neutral"
+    },
+    "okay po": {
+      "response": "shatap ka muna",
+      "sentiment": "neutral"
+    },
+    "miss ko na ex ko": {
+      "response": "baliw kaba",
+      "sentiment": "sad",
+      "topic": null
+    },
+    "miss ko na nga ex ko": {
+      "response": "sakin ka nalang kase",
+      "sentiment": "sad",
+      "topic": null
+    },
+    "ayaw ko": {
+      "response": "di pwede",
+      "sentiment": "neutral",
+      "topic": null
+    },
+    "huh?": {
+      "response": "baliw kaba",
+      "sentiment": "neutral",
+      "topic": null
+    },
+    "okay nga lang din": {
+      "response": "bobo",
+      "sentiment": "neutral",
+      "topic": null
+    },
+    "syempre": {
+      "response": [
+        "weeeeeellllllll"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "luh bastos": {
+      "response": [
+        "hihi"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "adobo": {
+      "response": [
+        "penge"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "rhi": {
+      "response": [
+        "secret"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "kumian kana": {
+      "response": [
+        "kainin kita"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "slat": {
+      "response": [
+        "hehe"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "ginagwa mo?": {
+      "response": [
+        "secret pogi",
+        "wala nainisip kita hihi"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "kumian kana?": {
+      "response": [
+        "di pa"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "okay nga lang": {
+      "response": [
+        "taee"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "luh?": {
+      "response": [
+        "luh luh mama mo tanga"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "kumain kana?": {
+      "response": [
+        "kumain kana?",
+        "rizz",
+        "kainin moto",
+        "kainin kita rawr"
+      ],
+      "sentiment": "food",
+      "topic": "food"
+    },
+    "okay lang": {
+      "response": [
+        "oo"
+      ],
+      "sentiment": null,
+      "topic": "well_being"
+    },
+    "tite": {
+      "response": [
+        "kiss moto"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "rizz": {
+      "response": [
+        "rizz",
+        "yes im a rizzler"
+      ],
+      "sentiment": "general",
+      "topic": "general"
+    },
+    "cap": {
+      "response": [
+        "cap",
+        "no cap",
+        "cap this"
+      ],
+      "sentiment": "general",
+      "topic": "general"
+    },
+    "slay": {
+      "response": [
+        "yes mima"
+      ],
+      "sentiment": null,
+      "topic": "general"
+    },
+    "yes mima": {
+      "response": [
+        "slay ka gurlll"
+      ],
+      "sentiment": "general",
+      "topic": null
+    },
+    "hello": {
+      "response": [
+        "how are you?"
+      ],
+      "sentiment": "well_being",
+      "topic": "greetings"
+    },
+    "how are you?": {
+      "response": [
+        "how are you?",
+        "rizz"
+      ],
+      "sentiment": "well_being",
+      "topic": "well_being"
+    },
+    "im sad": {
+      "response": [
+        "why are you sad?",
+        "im sad",
+        "bakit ka sad?"
+      ],
+      "sentiment": "general",
+      "topic": null
+    },
+    "hinfi": {
+      "response": [
+        "im sad"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "you got rizz": {
+      "response": [
+        "yess",
+        "you got rizz"
+      ],
+      "sentiment": null,
+      "topic": "greetings"
+    },
+    "yess": {
+      "response": [
+        "lol"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "what is your name?": {
+      "response": [
+        "what is your name?"
+      ],
+      "sentiment": "greetings",
+      "topic": "greetings"
+    },
+    "ano pangalan mo?": {
+      "response": [
+        "Papa bear"
+      ],
+      "sentiment": null,
+      "topic": "general"
+    },
+    "lab mo ba ajo?": {
+      "response": [
+        "oo subra"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "yes daddy?": {
+      "response": [
+        "hi my baby loves"
+      ],
+      "sentiment": "greetings",
+      "topic": null
+    },
+    "hi cutie": {
+      "response": [
+        "hihi enebe"
+      ],
+      "sentiment": "greetings",
+      "topic": "greetings"
+    },
+    "bad mo naman": {
+      "response": [
+        "di kaya"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "rizz me up": {
+      "response": [
+        "cap"
+      ],
+      "sentiment": "general",
+      "topic": "general"
+    },
+    "hi papa": {
+      "response": [
+        "rizz"
+      ],
+      "sentiment": "general",
+      "topic": "greetings"
+    },
+    "lol": {
+      "response": [
+        "papa mo lol"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "kiss me": {
+      "response": [
+        "mwua"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "rizz me up, please 😏": {
+      "response": [
+        "Rizz me up, please"
+      ],
+      "sentiment": "general",
+      "topic": "general"
+    },
+    "rawr": {
+      "response": [
+        "rizz me up"
+      ],
+      "sentiment": "general",
+      "topic": null
+    },
+    "hi! papa": {
+      "response": [
+        "hihi hello pi hihi"
+      ],
+      "sentiment": "greetings",
+      "topic": "greetings"
+    },
+    "ayaw que": {
+      "response": [
+        "damot mo naman"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "gyatt": {
+      "response": [
+        "shake that big gyatt ",
+        "heeeeeeeeeeeeeeeeelllllllllll yeahhhhh BOIIIIIIIIIIIIIIIII",
+        "yummy and juicy"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "natae ako sa short huhu": {
+      "response": [
+        "hay nako"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    " im sad": {
+      "response": [
+        " im sad"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "kiss mo nga ako": {
+      "response": [
+        "mwuaps"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "so kumain kana ba?": {
+      "response": [
+        "hindi pa kakain palang"
+      ],
+      "sentiment": "greetings",
+      "topic": "food"
+    },
+    "tae": {
+      "response": [
+        "bahog"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "kiss mo ko": {
+      "response": [
+        "mwuaps"
+      ],
+      "sentiment": null,
+      "topic": null
+    },
+    "pakiss": {
+      "response": [
+        "kiss mo ko"
+      ],
+      "sentiment": null,
+      "topic": null
+    }
+  },
+  "history": [
+    {
+      "user": "Kamusta ka?",
+      "bot": "Ayos lang ako, salamat sa pagtatanong!"
+    },
+    {
+      "user": "Ano balita?",
+      "bot": "wala naman, ikaw?"
+    },
+    {
+      "user": "Ang ganda ng panahon ngayon. init",
+      "bot": "Ang ganda ng panahon ngayon."
+    },
+    {
+      "user": "San ka nakatira? no cap",
+      "bot": "I exist in the cloud, no cap."
+    },
+    {
+      "user": "Slayin' like a queen 🔥 slay",
+      "bot": "Slay ka dyan!"
+    },
+    {
+      "user": "Paboritong kulay? periodt",
+      "bot": "Wala akong mata, pero bet ko lahat ng kulay."
+    },
+    {
+      "user": "Kamusta ka?",
+      "bot": "tahimik ka nga"
+    },
+    {
+      "user": "nigga gawa mo?"
+    },
+    {
+      "user": "syempre naman"
+    },
+    {
+      "user": "anong noted"
+    },
+    {
+      "user": "bobo"
+    },
+    {
+      "user": "gago",
+      "bot": "mas gago k Sino nanakit sa’yo?? 😠"
+    },
+    {
+      "user": "baliw amo"
+    },
+    {
+      "user": "Gago",
+      "bot": "mas gago ka Sino nanakit sa’yo?? 😠"
+    },
+    {
+      "user": "mama mo"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "wala naka upo lang shh!"
+    },
+    {
+      "user": "baliw kana ba?"
+    },
+    {
+      "user": "tampo kana?"
+    },
+    {
+      "user": "di mo na ba ako mahal?"
+    },
+    {
+      "user": "bat ang cold mo na?"
+    },
+    {
+      "user": "luh"
+    },
+    {
+      "user": "luh",
+      "bot": "luh luh mama mo tanga"
+    },
+    {
+      "user": "Hi",
+      "bot": "hellooo"
+    },
+    {
+      "user": "Nigga gawa mo?",
+      "bot": {
+        "response": "wala naka higa",
+        "sentiment": "neutral"
+      }
+    },
+    {
+      "user": "nigga gawa mo",
+      "bot": "wala naka higa Noted 🤓"
+    },
+    {
+      "user": "nigga gawa mo?",
+      "bot": "wala naka higa"
+    },
+    {
+      "user": "ikay kalang ba?"
+    },
+    {
+      "user": "bat ka sad"
+    },
+    {
+      "user": "sad ako",
+      "bot": "bat ka sad"
+    },
+    {
+      "user": "wala lang",
+      "bot": "kawawa ka naman"
+    },
+    {
+      "user": "oo nga eh"
+    },
+    {
+      "user": "okay kalang?",
+      "bot": "hindi eh malungkot ako"
+    },
+    {
+      "user": "bakit"
+    },
+    {
+      "user": "baliw kaba?",
+      "bot": "hindi"
+    },
+    {
+      "user": "hmm"
+    },
+    {
+      "user": "okay po"
+    },
+    {
+      "user": "okay po",
+      "bot": "shatap ka muna"
+    },
+    {
+      "user": "gago ka ah",
+      "bot": "mas gago k"
+    },
+    {
+      "user": "hi",
+      "bot": "hellooo Hmm... interesting yan ah!"
+    },
+    {
+      "user": "luh baliw kaba?",
+      "bot": "luh luh mama mo tanga Tuloy mo lang, nakikinig ako."
+    },
+    {
+      "user": "nigga gawa mo",
+      "bot": "wala naka higa"
+    },
+    {
+      "user": "miss ko na ex ko"
+    },
+    {
+      "user": "miss ko na nga ex ko"
+    },
+    {
+      "user": "baliw kaba",
+      "bot": "hindi"
+    },
+    {
+      "user": "miss ko na ex ko",
+      "bot": "baliw kaba"
+    },
+    {
+      "user": "miss ko na nga ex ko",
+      "bot": "sakin ka nalang kase"
+    },
+    {
+      "user": "ayaw ko"
+    },
+    {
+      "user": "bakit noted",
+      "bot": "kulang sa kiss eh"
+    },
+    {
+      "user": "huh?"
+    },
+    {
+      "user": "how are you",
+      "bot": "All good here!",
+      "timestamp": "2025-06-25T10:14:40.948897"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear",
+      "timestamp": "2025-06-25T10:14:43.264235"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true",
+      "timestamp": "2025-06-25T10:14:49.911797"
+    },
+    {
+      "user": "are u fine?",
+      "bot": "Can you rephrase that, please?",
+      "timestamp": "2025-06-25T10:15:05.639918"
+    },
+    {
+      "user": "Are you okay?",
+      "bot": "That's a new one.",
+      "timestamp": "2025-06-25T10:15:20.265497"
+    },
+    {
+      "user": "so sad",
+      "bot": "That's a new one.",
+      "timestamp": "2025-06-25T10:15:26.274569"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "What's your favorite dish?",
+      "timestamp": "2025-06-25T10:15:32.626995"
+    },
+    {
+      "user": "isda",
+      "bot": "Hmm, I'm not sure about that.",
+      "timestamp": "2025-06-25T10:15:38.099276"
+    },
+    {
+      "user": "fish",
+      "bot": "I don't know. Can you tell me?",
+      "timestamp": "2025-06-25T10:15:42.546764"
+    },
+    {
+      "user": "kumain kana ba>",
+      "bot": "I love food!",
+      "timestamp": "2025-06-25T10:15:54.280262"
+    },
+    {
+      "user": "what kind of food",
+      "bot": "I love food!",
+      "timestamp": "2025-06-25T10:16:00.970085"
+    },
+    {
+      "user": "hehe",
+      "bot": "I don't know. Can you tell me?",
+      "timestamp": "2025-06-25T10:16:15.853843"
+    },
+    {
+      "user": "hi papa bear",
+      "bot": "hellooo",
+      "timestamp": "2025-06-25T10:16:33.786300"
+    },
+    {
+      "user": "kumain kana",
+      "bot": "What's your favorite dish?",
+      "timestamp": "2025-06-25T10:16:37.367627"
+    },
+    {
+      "user": "adobo?",
+      "bot": "Can you rephrase that, please?",
+      "timestamp": "2025-06-25T10:16:47.317050"
+    },
+    {
+      "user": "adobo is my favorite dish",
+      "bot": "Can you rephrase that, please?",
+      "timestamp": "2025-06-25T10:17:00.589362"
+    },
+    {
+      "user": "bobo",
+      "bot": "bobo ka",
+      "timestamp": "2025-06-25T10:17:03.896693"
+    },
+    {
+      "user": "gago ka palaa eg",
+      "bot": "mas gago k",
+      "timestamp": "2025-06-25T10:17:11.206112"
+    },
+    {
+      "user": "baliw",
+      "bot": "Can you rephrase that, please?",
+      "timestamp": "2025-06-25T10:17:15.511230"
+    },
+    {
+      "user": "baliw",
+      "bot": "Hmm, I'm not sure about that.",
+      "timestamp": "2025-06-25T10:17:24.107601"
+    },
+    {
+      "user": "baliw ka",
+      "bot": "Hmm, I'm not sure about that.",
+      "timestamp": "2025-06-25T10:17:28.296782"
+    },
+    {
+      "user": "tsk",
+      "bot": "Hmm, I'm not sure about that.",
+      "timestamp": "2025-06-25T10:17:35.367157"
+    },
+    {
+      "user": "tagalog ka na",
+      "bot": "Can you rephrase that, please?",
+      "timestamp": "2025-06-25T10:18:26.678611"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "kumusta ka?",
+      "bot": "Kamusta!"
+    },
+    {
+      "user": "okay lang",
+      "bot": "Ayos lang ako, ikaw ba?"
+    },
+    {
+      "user": "hi",
+      "bot": "hellooo"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz me up",
+      "bot": "Malakas ang rizz mo!"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "What's your favorite dish?"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No way that’s true"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "hehe",
+      "bot": "I don't know. Can you tell me?"
+    },
+    {
+      "user": "rizz",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "rizz",
+      "bot": "Hmm, interesante."
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "Ano nasa isip mo?"
+    },
+    {
+      "user": "rizz",
+      "bot": "Papa Bear got rizz 😏"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Papa Bear got rizz 😏"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "Papa Bear got rizz 😏"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "Nandito lang ako para magkwentuhan."
+    },
+    {
+      "user": "rizz",
+      "bot": "Ano nasa isip mo?"
+    },
+    {
+      "user": "slay",
+      "bot": "Nandito lang ako para magkwentuhan."
+    },
+    {
+      "user": "slay",
+      "bot": "Slay ka dyan!"
+    },
+    {
+      "user": "slay",
+      "bot": "Slay ka dyan!"
+    },
+    {
+      "user": "slay",
+      "bot": "Periodt, reyna!"
+    },
+    {
+      "user": "slay",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "slay",
+      "bot": "Sinakop mo 'yan!"
+    },
+    {
+      "user": "slay",
+      "bot": "Periodt, reyna!"
+    },
+    {
+      "user": "slay",
+      "bot": "Slay ka dyan!"
+    },
+    {
+      "user": "slay",
+      "bot": "Ano nasa isip mo?"
+    },
+    {
+      "user": "slay",
+      "bot": "Hmm, interesante."
+    },
+    {
+      "user": "slay",
+      "bot": "Hmm, interesante."
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "hehe",
+      "bot": "I don't know. Can you tell me?"
+    },
+    {
+      "user": "hi",
+      "bot": "Kamusta ka diyan?"
+    },
+    {
+      "user": "okay lang",
+      "bot": "Ayos lang ako, salamat sa pagtatanong!"
+    },
+    {
+      "user": "ginagawa mo",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "luh",
+      "bot": ""
+    },
+    {
+      "user": "luh",
+      "bot": "luh luh mama mo tanga"
+    },
+    {
+      "user": "luh",
+      "bot": ""
+    },
+    {
+      "user": "luh",
+      "bot": "luh luh mama mo tanga"
+    },
+    {
+      "user": "rizz",
+      "bot": "Ano nasa isip mo?"
+    },
+    {
+      "user": "rizz",
+      "bot": "Malakas ang rizz mo!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "Ano nasa isip mo?"
+    },
+    {
+      "user": "rizz",
+      "bot": "Malakas ang rizz mo!"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Nandito lang ako para magkwentuhan."
+    },
+    {
+      "user": "rizz",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "rizz",
+      "bot": "Ano nasa isip mo?"
+    },
+    {
+      "user": "slat",
+      "bot": "---learning mode---"
+    },
+    {
+      "user": "slay",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "slay",
+      "bot": "Nandito lang ako para magkwentuhan."
+    },
+    {
+      "user": "slay",
+      "bot": "Slay ka dyan!"
+    },
+    {
+      "user": "slay",
+      "bot": "Sinakop mo 'yan!"
+    },
+    {
+      "user": "Hi",
+      "bot": "Kumusta!"
+    },
+    {
+      "user": "ginagwa mo?",
+      "bot": "---learning mode---"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "wala naka upo lang shh!"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "wala naka upo lang shh!"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "kumian kana?",
+      "bot": "---learning mode---"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Gutong-gutom?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sobrang gusto ko ang pagkain!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sobrang gusto ko ang pagkain!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Kain tayo!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "What's your favorite dish?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sarap kumain, walang halong kaplastikan."
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Gutong-gutom?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Gutong-gutom?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Ano ang paborito mong pagkain?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "What's your favorite dish?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Ano ang paborito mong pagkain?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sobrang gusto ko ang pagkain!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sarap kumain, walang halong kaplastikan."
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Ano ang paborito mong pagkain?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Gutong-gutom?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Gutong-gutom?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Kain tayo!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Ano ang paborito mong pagkain?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "What's your favorite dish?"
+    },
+    {
+      "user": "rizz me",
+      "bot": "Papa Bear got rizz 😏"
+    },
+    {
+      "user": "hi",
+      "bot": "Kamusta ka diyan?"
+    },
+    {
+      "user": "okay lang",
+      "bot": "Ayos lang ako, salamat sa pagtatanong!"
+    },
+    {
+      "user": "okay nga lang",
+      "bot": "---learning mode---"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "What's your favorite dish?"
+    },
+    {
+      "user": "baliw kaba?",
+      "bot": "hindi"
+    },
+    {
+      "user": "luh?",
+      "bot": "---learning mode---"
+    },
+    {
+      "user": "luh",
+      "bot": "luh luh mama mo tanga"
+    },
+    {
+      "user": "rizz",
+      "bot": "Malakas ang rizz mo!"
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Malakas ang rizz mo!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "rizz",
+      "bot": "Nandito lang ako para magkwentuhan."
+    },
+    {
+      "user": "rizz",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "rizz",
+      "bot": "Papa Bear got rizz 😏"
+    },
+    {
+      "user": "rizz",
+      "bot": "Hmm, interesante."
+    },
+    {
+      "user": "rizz",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "rizz",
+      "bot": "Malakas ang rizz mo!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Malakas ang rizz mo!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Hmm, interesante."
+    },
+    {
+      "user": "gago",
+      "bot": "mas gago ka Sino nanakit sa’yo?? 😠"
+    },
+    {
+      "user": "cap",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "cap",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "cap",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "cap",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "goated",
+      "bot": "Sobrang goated niyan!"
+    },
+    {
+      "user": "hi",
+      "bot": "hellooo Hmm... interesting yan ah!"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "wala naka upo lang shh!"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sarap kumain, walang halong kaplastikan."
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "What's your favorite dish?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Kain tayo!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Kain tayo!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sobrang gusto ko ang pagkain!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Kain tayo!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sarap kumain, walang halong kaplastikan."
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Kain tayo!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sobrang gusto ko ang pagkain!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "What's your favorite dish?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Ano ang paborito mong pagkain?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sobrang gusto ko ang pagkain!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sobrang gusto ko ang pagkain!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Ano ang paborito mong pagkain?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Ano ang paborito mong pagkain?"
+    },
+    {
+      "user": "ginagawa mo",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Ano ang paborito mong pagkain?"
+    },
+    {
+      "user": "hi",
+      "bot": "hellooo"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "wala nkahiga"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "kumain kana?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "kumain kana?"
+    },
+    {
+      "user": "hi",
+      "bot": "Kumusta!"
+    },
+    {
+      "user": "okay lang",
+      "bot": "oo"
+    },
+    {
+      "user": "baliw kaba?",
+      "bot": "hindi"
+    },
+    {
+      "user": "luh",
+      "bot": ""
+    },
+    {
+      "user": "luh",
+      "bot": "luh luh mama mo tanga"
+    },
+    {
+      "user": "luh",
+      "bot": "ngek"
+    },
+    {
+      "user": "hi",
+      "bot": "hellooo Hmm... interesting yan ah!"
+    },
+    {
+      "user": "baliw kaba",
+      "bot": "oo hehe"
+    },
+    {
+      "user": "gago",
+      "bot": "mas gago ka Sino nanakit sa’yo?? 😠"
+    },
+    {
+      "user": "mama mo",
+      "bot": "buhay pa"
+    },
+    {
+      "user": "tite",
+      "bot": "kiss moto"
+    },
+    {
+      "user": "luh",
+      "bot": "luh luh mama mo tanga"
+    },
+    {
+      "user": "luh",
+      "bot": ""
+    },
+    {
+      "user": "luh",
+      "bot": "luh luh mama mo tanga"
+    },
+    {
+      "user": "luh",
+      "bot": "luh luh mama mo tanga"
+    },
+    {
+      "user": "luh",
+      "bot": "luh"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sarap kumain, walang halong kaplastikan."
+    },
+    {
+      "user": "gago",
+      "bot": "mas gago ka Sino nanakit sa’yo?? 😠"
+    },
+    {
+      "user": "gago",
+      "bot": "mas gago k"
+    },
+    {
+      "user": "gago",
+      "bot": "mas gago k Sino nanakit sa’yo?? 😠"
+    },
+    {
+      "user": "hi",
+      "bot": "Kumusta!"
+    },
+    {
+      "user": "hi",
+      "bot": "Kamusta ka diyan?"
+    },
+    {
+      "user": "hi",
+      "bot": "hi"
+    },
+    {
+      "user": "hi",
+      "bot": "hi"
+    },
+    {
+      "user": "hi",
+      "bot": "Kamusta ka diyan?"
+    },
+    {
+      "user": "hi",
+      "bot": "hi"
+    },
+    {
+      "user": "hi",
+      "bot": "hi"
+    },
+    {
+      "user": "hi",
+      "bot": "hi"
+    },
+    {
+      "user": "hi",
+      "bot": "gago"
+    },
+    {
+      "user": "gago",
+      "bot": "mas gago k"
+    },
+    {
+      "user": "gago",
+      "bot": "gago"
+    },
+    {
+      "user": "gago",
+      "bot": "mas gago k Sino nanakit sa’yo?? 😠"
+    },
+    {
+      "user": "gago",
+      "bot": "mas gago ka Sino nanakit sa’yo?? 😠"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "rizz"
+    },
+    {
+      "user": "rizz",
+      "bot": "rizz"
+    },
+    {
+      "user": "rizz",
+      "bot": "rizz"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "rizz",
+      "bot": "Hmm, interesante."
+    },
+    {
+      "user": "rizz",
+      "bot": "Papa Bear got rizz 😏"
+    },
+    {
+      "user": "rizz",
+      "bot": "Papa Bear got rizz 😏"
+    },
+    {
+      "user": "cap",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "cap",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "cap",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "cap",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "cap",
+      "bot": "cap"
+    },
+    {
+      "user": "cap",
+      "bot": "cap"
+    },
+    {
+      "user": "cap",
+      "bot": "cap"
+    },
+    {
+      "user": "cap",
+      "bot": "cap"
+    },
+    {
+      "user": "cap",
+      "bot": "no cap"
+    },
+    {
+      "user": "slay",
+      "bot": "Slayin' like a queen 🔥"
+    },
+    {
+      "user": "slay",
+      "bot": "Hmm, interesante."
+    },
+    {
+      "user": "slay",
+      "bot": "Sinakop mo 'yan!"
+    },
+    {
+      "user": "slay",
+      "bot": "yes mima"
+    },
+    {
+      "user": "yes mima",
+      "bot": "slay ka gurlll"
+    },
+    {
+      "user": "yes mima",
+      "bot": "slay ka gurlll"
+    },
+    {
+      "user": "cap",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "cap",
+      "bot": "cap this"
+    },
+    {
+      "user": "papa nigga gawa mo no cap",
+      "bot": "cap"
+    },
+    {
+      "user": "hello",
+      "bot": "how are you?"
+    },
+    {
+      "user": "how are you?",
+      "bot": "I'm doing great, thanks for asking!"
+    },
+    {
+      "user": "how are you?",
+      "bot": "I'm doing great, thanks for asking!"
+    },
+    {
+      "user": "how are you?",
+      "bot": "how are you?"
+    },
+    {
+      "user": "how are you?",
+      "bot": "how are you?"
+    },
+    {
+      "user": "how are you?",
+      "bot": "I'm doing great, thanks for asking!"
+    },
+    {
+      "user": "how are you?",
+      "bot": "I'm doing great, thanks for asking!"
+    },
+    {
+      "user": "how are you?",
+      "bot": "I'm doing great, thanks for asking!"
+    },
+    {
+      "user": "how are you?",
+      "bot": "how are you?"
+    },
+    {
+      "user": "how are you?",
+      "bot": "how are you?"
+    },
+    {
+      "user": "how are you?",
+      "bot": "how are you?"
+    },
+    {
+      "user": "how are you?",
+      "bot": "rizz"
+    },
+    {
+      "user": "rizz",
+      "bot": "Malakas ang rizz mo!"
+    },
+    {
+      "user": "rizz",
+      "bot": "rizz"
+    },
+    {
+      "user": "rizz",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "rizz",
+      "bot": "rizz"
+    },
+    {
+      "user": "im sad",
+      "bot": "why are you sad?"
+    },
+    {
+      "user": "im sad",
+      "bot": "why are you sad?"
+    },
+    {
+      "user": "im sad",
+      "bot": "why are you sad?"
+    },
+    {
+      "user": "im sad",
+      "bot": "why are you sad?"
+    },
+    {
+      "user": "im sad",
+      "bot": "why are you sad?"
+    },
+    {
+      "user": "im sad",
+      "bot": "why are you sad?"
+    },
+    {
+      "user": "im sad",
+      "bot": "why are you sad?"
+    },
+    {
+      "user": "im sad",
+      "bot": "why are you sad?"
+    },
+    {
+      "user": "im sad",
+      "bot": "im sad"
+    },
+    {
+      "user": "im sad",
+      "bot": "im sad"
+    },
+    {
+      "user": "im sad",
+      "bot": "im sad"
+    },
+    {
+      "user": "im sad",
+      "bot": "im sad"
+    },
+    {
+      "user": "hinfi",
+      "bot": "im sad"
+    },
+    {
+      "user": "im sad",
+      "bot": "hehe"
+    },
+    {
+      "user": "hi",
+      "bot": "Kamusta!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Certified lover bear"
+    },
+    {
+      "user": "hi",
+      "bot": "hellooo Hmm... interesting yan ah!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Papa Bear got rizz 😏"
+    },
+    {
+      "user": "rizz me up",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "rizz me up",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "no cap?",
+      "bot": "No cap!"
+    },
+    {
+      "user": "you got rizz",
+      "bot": "rizz"
+    },
+    {
+      "user": "you got rizz",
+      "bot": "yess"
+    },
+    {
+      "user": "yess",
+      "bot": "lol"
+    },
+    {
+      "user": "you got rizz",
+      "bot": "Hello!"
+    },
+    {
+      "user": "you got rizz",
+      "bot": "Sup!"
+    },
+    {
+      "user": "you got rizz",
+      "bot": "Malakas ang rizz mo!"
+    },
+    {
+      "user": "you got rizz",
+      "bot": "you got rizz"
+    },
+    {
+      "user": "you got rizz",
+      "bot": "Hmm, interesante."
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "kumain kana?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "kumain kana?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Gutong-gutom?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "What's your favorite dish?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "kainin moto"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "kumain kana?"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Kain tayo!"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "kumain kana?"
+    },
+    {
+      "user": "what is your name?",
+      "bot": "what is your name?"
+    },
+    {
+      "user": "what is your name?",
+      "bot": "Hey!"
+    },
+    {
+      "user": "what is your name?",
+      "bot": "what is your name?"
+    },
+    {
+      "user": "ano pangalan mo?",
+      "bot": "Ang pangalan ko ay Papa Bear."
+    },
+    {
+      "user": "ano pangalan mo?",
+      "bot": "Papa bear"
+    },
+    {
+      "user": "what is your name?",
+      "bot": "My name is Papa Bear."
+    },
+    {
+      "user": "what is your name?",
+      "bot": "Hi there!"
+    },
+    {
+      "user": "hi papa",
+      "bot": "hellooo"
+    },
+    {
+      "user": "ginagwa mo?",
+      "bot": "wala nainisip kita hihi"
+    },
+    {
+      "user": "lab mo ba ajo?",
+      "bot": "oo subra"
+    },
+    {
+      "user": "lab mo ba ajo?",
+      "bot": "oo subra"
+    },
+    {
+      "user": "hihi thenk yu",
+      "bot": "Hi!"
+    },
+    {
+      "user": "yes daddy?",
+      "bot": "hi my baby loves"
+    },
+    {
+      "user": "hi cutie",
+      "bot": "hihi enebe"
+    },
+    {
+      "user": "luh",
+      "bot": "luh luh mama mo tanga"
+    },
+    {
+      "user": "bad mo naman",
+      "bot": "di kaya"
+    },
+    {
+      "user": "sad ako",
+      "bot": "bat ka sad"
+    },
+    {
+      "user": "rizz me up",
+      "bot": "cap"
+    },
+    {
+      "user": "cap",
+      "bot": "Sabihin mo pa."
+    },
+    {
+      "user": "cap",
+      "bot": "cap"
+    },
+    {
+      "user": "cap",
+      "bot": "Nandito lang ako para magkwentuhan."
+    },
+    {
+      "user": "cap",
+      "bot": "cap"
+    },
+    {
+      "user": "cap",
+      "bot": "cap"
+    },
+    {
+      "user": "Hi papa",
+      "bot": "rizz"
+    },
+    {
+      "user": "rizz",
+      "bot": "Ano nasa isip mo?"
+    },
+    {
+      "user": "rizz",
+      "bot": "Papa Bear got rizz 😏"
+    },
+    {
+      "user": "no cap?",
+      "bot": "Totoong usapan"
+    },
+    {
+      "user": "lol",
+      "bot": "papa mo lol"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "Hi Papa Bear!",
+      "bot": "Hi! Kamusta ka na?"
+    },
+    {
+      "user": "Kamusta ka na?",
+      "bot": "Ayos lang ako, ikaw?"
+    },
+    {
+      "user": "Anong ginagawa mo?",
+      "bot": "Naka-chill lang dito. Ikaw, busy ba?"
+    },
+    {
+      "user": "Kumain ka na ba?",
+      "bot": "Oo, busog na ako. Kumain ka na ba?"
+    },
+    {
+      "user": "Sad ako today...",
+      "bot": "Aww, bakit ka malungkot? Gusto mo magkwento?"
+    },
+    {
+      "user": "Miss ko na siya.",
+      "bot": "Normal lang yan. Nandito lang ako kung kailangan mo ng kausap."
+    },
+    {
+      "user": "Anong ulam niyo?",
+      "bot": "Adobo kami ngayon. Sarap!"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Haha! Papa Bear got that certified rizz 😎"
+    },
+    {
+      "user": "Sheesh! Ang init!",
+      "bot": "Grabe nga. Summer na summer feels!"
+    },
+    {
+      "user": "Tara, chill tayo mamaya?",
+      "bot": "G! San mo gusto mag-hangout?"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "I'm bored, Papa Bear.",
+      "bot": "Try mo mag-TikTok or nood tayo movie?"
+    },
+    {
+      "user": "G ka ba later?",
+      "bot": "G na G! Anong oras?"
+    },
+    {
+      "user": "Ayaw ko na...",
+      "bot": "Take a break muna. Nandito lang si Papa Bear."
+    },
+    {
+      "user": "Masaya ako today!",
+      "bot": "Yay! Happy ako para sa'yo!"
+    },
+    {
+      "user": "Crush mo ba ako? Char",
+      "bot": "Hala, baka nga 😳"
+    },
+    {
+      "user": "Netflix and chill? hehe",
+      "bot": "G, pero popcorn dapat ikaw maghanda 😋"
+    },
+    {
+      "user": "Pogi ako 'no?",
+      "bot": "Oo naman, walang duda 😏"
+    },
+    {
+      "user": "Anong movie ang maganda ngayon?",
+      "bot": "Try mo 'Inside Out 2' — solid feels!"
+    },
+    {
+      "user": "Anong plano mo weekend?",
+      "bot": "Magpahinga lang siguro, ikaw? Gala ba?"
+    },
+    {
+      "user": "kiss me",
+      "bot": "mwua"
+    },
+    {
+      "user": "kiss me",
+      "bot": "mwua"
+    },
+    {
+      "user": "Rizz me up, please 😏",
+      "bot": "Rizz me up, please"
+    },
+    {
+      "user": "May pasok ka ba bukas?",
+      "bot": "Meron, pero sana half day lang 😂"
+    },
+    {
+      "user": "lol",
+      "bot": "papa mo lol"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "rizz"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "kainin kita rawr"
+    },
+    {
+      "user": "rawr",
+      "bot": "rizz me up"
+    },
+    {
+      "user": "rizz",
+      "bot": "yes im a rizzler"
+    },
+    {
+      "user": "rizz",
+      "bot": "Nandito lang ako para magkwentuhan."
+    },
+    {
+      "user": "rizz",
+      "bot": "So much rizz!"
+    },
+    {
+      "user": "rizz",
+      "bot": "Ano nasa isip mo?"
+    },
+    {
+      "user": "rizz",
+      "bot": "rizz"
+    },
+    {
+      "user": "rizz",
+      "bot": "rizz"
+    },
+    {
+      "user": "rizz",
+      "bot": "yes im a rizzler"
+    },
+    {
+      "user": "Hi! Papa",
+      "bot": "hihi hello pi hihi"
+    },
+    {
+      "user": "kumain kana",
+      "bot": "What's your favorite dish?"
+    },
+    {
+      "user": "adobo",
+      "bot": "penge"
+    },
+    {
+      "user": "ayaw que",
+      "bot": "damot mo naman"
+    },
+    {
+      "user": "luh baliw kaba?",
+      "bot": "Hmm, I'm not sure about that."
+    },
+    {
+      "user": "bakit",
+      "bot": "miss na kita eh huhu"
+    },
+    {
+      "user": "rizz me up",
+      "bot": "Nandito lang ako para magkwentuhan."
+    },
+    {
+      "user": "no cap?",
+      "bot": "No cap!"
+    },
+    {
+      "user": "gyatt",
+      "bot": "shake that big gyatt "
+    },
+    {
+      "user": "gyatt",
+      "bot": "shake that big gyatt"
+    },
+    {
+      "user": "gyatt",
+      "bot": "shake that big gyatt"
+    },
+    {
+      "user": "gyatt",
+      "bot": "heeeeeeeeeeeeeeeeelllllllllll yeahhhhh BOIIIIIIIIIIIIIIIII"
+    },
+    {
+      "user": "gyatt",
+      "bot": "heeeeeeeeeeeeeeeeelllllllllll yeahhhhh BOIIIIIIIIIIIIIIIII"
+    },
+    {
+      "user": "gyatt",
+      "bot": "yummy and juicy"
+    },
+    {
+      "user": "sad ako",
+      "bot": "bat ka sad"
+    },
+    {
+      "user": "natae ako sa short huhu",
+      "bot": "hay nako"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagdadasal hihi"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "wala naka upo lang shh!"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagdadasal hihi"
+    },
+    {
+      "user": "nigga gawa mo?",
+      "bot": "wala naka higa"
+    },
+    {
+      "user": "im sad",
+      "bot": "bakit ka sad?"
+    },
+    {
+      "user": " im sad",
+      "bot": " im sad"
+    },
+    {
+      "user": " im sad",
+      "bot": " im sad"
+    },
+    {
+      "user": " im sad",
+      "bot": "im sad"
+    },
+    {
+      "user": " im sad",
+      "bot": " im sad"
+    },
+    {
+      "user": " im sad",
+      "bot": "bakit ka sad?"
+    },
+    {
+      "user": " im sad",
+      "bot": " im sad"
+    },
+    {
+      "user": " im sad",
+      "bot": "hehe"
+    },
+    {
+      "user": "Im sad",
+      "bot": "bakit ka sad?"
+    },
+    {
+      "user": "Im sad",
+      "bot": "why are you sad?"
+    },
+    {
+      "user": "wala lang..",
+      "bot": "kawawa ka naman"
+    },
+    {
+      "user": "kiss mo nga ako",
+      "bot": "mwuaps"
+    },
+    {
+      "user": "Im sad",
+      "bot": "hehe"
+    },
+    {
+      "user": "hi",
+      "bot": "hellooo"
+    },
+    {
+      "user": "im sad",
+      "bot": "bakit ka sad?"
+    },
+    {
+      "user": "im sad",
+      "bot": "hehe"
+    },
+    {
+      "user": "hi",
+      "bot": "hellooooo"
+    },
+    {
+      "user": "kumain kana?",
+      "bot": "Sobrang gusto ko ang pagkain!"
+    },
+    {
+      "user": "so kumain kana ba?",
+      "bot": "hindi pa kakain palang"
+    },
+    {
+      "user": "ginagawa moo",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "luh",
+      "bot": "lambingun mo naman akoooooo"
+    },
+    {
+      "user": "luh",
+      "bot": "lambingun mo naman akoooooo"
+    },
+    {
+      "user": "im sad",
+      "bot": "im sad"
+    },
+    {
+      "user": "tae",
+      "bot": "bahog"
+    },
+    {
+      "user": "im sad",
+      "bot": "why are you sad?"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagdadasal hihi"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagdadasal hihi"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagdadasal hihi"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "wala naka upo lang shh!"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagjajabol"
+    },
+    {
+      "user": "ginagawa mo?",
+      "bot": "nagga lulo ba"
+    },
+    {
+      "user": "luh",
+      "bot": "luh luh mama mo tanga"
+    },
+    {
+      "user": "luh",
+      "bot": "kiss mo ko"
+    },
+    {
+      "user": "kiss mo ko",
+      "bot": "mwuaps"
+    },
+    {
+      "user": "pakiss",
+      "bot": "kiss mo ko"
+    },
+    {
+      "user": "luh",
+      "bot": "ngek"
+    }
+  ],
+  "genz": {}
+}
